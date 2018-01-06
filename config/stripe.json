@@ -1,0 +1,7 @@
+{
+    "secretKey": "STRIPE_SECRET_KEY_PLACEHOLDER",
+    "publicKey": "STRIPE_PUBLIC_KEY_PLACEHOLDER",
+    "stripeCurrency": "aud",
+    "stripeDescription": "expressCart payment",
+    "stripeLogoURL": "http://localhost:1111/images/stripelogo.png"
+}
