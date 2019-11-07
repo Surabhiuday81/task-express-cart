@@ -3,5 +3,6 @@
     "publicKey": "STRIPE_PUBLIC_KEY_PLACEHOLDER_is_not_real",
     "stripeCurrency": "usd",
     "stripeDescription": "expressCart payment",
-    "stripeLogoURL": "http://localhost:1111/images/stripelogo.png"
+    "stripeLogoURL": "http://localhost:1111/images/stripelogo.png",
+    "stripeWebhookSecret": ""
 }
