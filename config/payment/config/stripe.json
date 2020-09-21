@@ -1,4 +1,5 @@
 {
+    "description": "Card payment",
     "secretKey": "STRIPE_SECRET_KEY_PLACEHOLDER",
     "publicKey": "STRIPE_PUBLIC_KEY_PLACEHOLDER",
     "stripeCurrency": "usd",
